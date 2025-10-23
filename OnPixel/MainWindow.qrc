@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resource/circle.svg</file>
+        <file>resource/polygon.svg</file>
+        <file>resource/rectangle.svg</file>
+        <file>resource/objects.png</file>
+        <file>resource/open.png</file>
+        <file>resource/save.png</file>
+        <file>resource/pause.svg</file>
+        <file>resource/reset.svg</file>
+        <file>resource/start.svg</file>
+        <file>resource/stop.svg</file>
+        <file>resource/edit.png</file>
+    </qresource>
+</RCC>
